@@ -1,12 +1,12 @@
 
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "notes": "salemdomain restaurant1",
-  "pub_date": "2026-11-29T11:36:39Z",
+  "pub_date": "2026-12-02T11:36:39Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmRGYlZLRkp5WmU3Q0dJakxHNUVhYThaaGNjb2xoODQyaWE4UWNUUlRyZXl1THBTM2hUanFTdU9ISWtZR3oxRlI2U1BtNGltb2ZsNFE1cUM1N0lkYjVpWGFXN20yTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgxNjQ0CWZpbGU6c2FsZW1kb21haW4tbHVrbWFuXzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQp2eGxhMlIya3p0MkxsVnB3KzUxMFZaZ2lZelFpVFFON2p6enJtS2FPMWgyK1JnWTRsbVdyZi8yVTVXczUyZXVGb3BqRDVBbVVpTVdmWVhKOGxodW9Cdz09Cg==",
-      "url": "https://github.com/salemdomain/salemdomain-restaurant1/releases/download/v0.1.5/salemdomain-lukman_0.1.5_x64-setup.exe"
+      "url": "https://github.com/salemdomain/salemdomain-restaurant1/releases/download/v0.1.6/salemdomain-lukman_0.1.6_x64-setup.exe"
     }
   }
 }
