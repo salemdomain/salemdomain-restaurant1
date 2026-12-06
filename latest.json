@@ -1,12 +1,12 @@
 
 {
-  "version": "0.1.10",
-  "notes": "fixed waiter and customer order number and adding order in existing order",
+  "version": "0.1.11",
+  "notes": "fixed branding icon to update automatically and progmatically and fixed app updtes bags and added new features",
   "pub_date": "2026-12-06T11:36:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmRGYlZLRkp5WlN5Y3VFRWsyUUdQVjAwaVUveFlMRTBIVU51akNoc2V6aEFkbDhrUjJ2eW9JWEVONFhVZnZINHptMWd1QlUrWHAycDhYaFhaNTk5Smtwc0c0TS85Wmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkyOTE2CWZpbGU6c2FsZW1kb21haW4tbHVrbWFuXzAuMS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwClVGZG5lazlNZS84bFBhK1V6ZU9LU2tPbTFpTURXNUdMM1JxMW53b1NMbU1QSHRqWXF4M3FCYVlvWVZQRW1iaU1oQ2UwS1ZIUFF6WjlTRVMyTjJWR0NRPT0K",
-      "url": "https://github.com/salemdomain/salemdomain-restaurant1/releases/download/v0.1.10/salemdomain-lukman_0.1.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmRGYlZLRkp5WmVjUnVLbVFKRk1FNXQySUhBWVhNeVlIZUkvTEpkclFqcEFjYmZZTWYxRWJPb3R2UXo5TnphV05rRjBrYVM1SndDQzZCVEpCbzFzSHlob1NYZFBuVGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NjY4CWZpbGU6c2FsZW1kb21haW4tbHVrbWFuXzAuMS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjExCktWOXhRUm5ESDZtTkxFdnkrMW00K1V6alV0RkgvdFBzNnVHejdITXRxMzEvWGczbGtyYm40clhzQmNJdzNSTjlwb0hHT2ppTDFzSWlnaFVTekVUeURBPT0K",
+      "url": "https://github.com/salemdomain/salemdomain-restaurant1/releases/download/v0.1.11/salemdomain-lukman_0.1.11_x64-setup.exe"
     }
   }
 }
