@@ -1,12 +1,12 @@
 
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "notes": "fixed many bugs and added many features.",
-  "pub_date": "2026-12-20T16:58:16Z",
+  "pub_date": "2026-12-21T06:10:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmRGYlZLRkp5WmIvcTBaU2htL25UNlIzb1FHVHVnZVlHbXIyTGUwc3pXZzlRWUp6c0FicUJva2V5SkdsOUZJQnNnQ09QekkwK3ZPY2xFWDM2MnkvS2ZPQmp4T2dYa1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1NzkzCWZpbGU6c2FsZW1kb21haW4tbHVrbWFuXzAuMS4xNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjE0Ck5XN21BU2puaDhCUHlHOUFMNzVQZTMybmtuUDZOMWc3Q0twN2U2SkY2YU1MSEZxVWU4VnJ0K0VDYmFLUC9wRTVFaFV5ay9rMlpqcVg1MXdyaHRpNkNRPT0K",
-      "url": "https://github.com/salemdomain/salemdomain-restaurant1/releases/download/v0.1.14/salemdomain-lukman_0.1.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmRGYlZLRkp5WldDUnJKQVBua0dkUXROSlcrdnJKN24wczgrV0NGMVNKSVM2d2pvTTAvSWJReGZWY0VPRDAvT0FyY28xblFSVEhDNTlOZk5ZdnpIMHp5ajE5QVVDVUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMzMTAxCWZpbGU6c2FsZW1kb21haW4tbHVrbWFuXzAuMS4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjE1ClorbU1KWlVTL1F0ZkY1eVAyUG9JSzUrNVA2Vjljb2pOak1rN29kSHN4N21YZUhySzRZYWlQSStNak5nNWsvanFtdzhFRlY1K1l4R2NnMm9rLzFaeUNnPT0K",
+      "url": "https://github.com/salemdomain/salemdomain-restaurant1/releases/download/v0.1.15/salemdomain-lukman_0.1.15_x64-setup.exe"
     }
   }
 }
